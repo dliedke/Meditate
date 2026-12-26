@@ -87,3 +87,28 @@ Only after all checks pass, copy the file to `Export/Meditate.iq` (ignored by gi
 - Prepare a "What's New" line for English, Portuguese (Brazil and Portugal) and Korean, in the form `9.4.0 - Added support for ...`.
 - If a published version is broken, raise the version number for the fix so users receive the update.
 - Commit message: the version and the change, e.g. `9.3.0 - Added support for ...`.
+
+## What's New texts
+
+Newest first. Add the lines for each new version here. The Portuguese text is used for both Brazil and Portugal.
+
+### English
+
+```
+9.4.0 - Fixed corrupted text and icons from version 9.3.0
+9.3.0 - Added support for fēnix® 9, fēnix® 9 Pro, fēnix® 9 Pro Solar and MARQ® (Gen 3)
+```
+
+### Português
+
+```
+9.4.0 - Corrigidos os textos e ícones corrompidos da versão 9.3.0
+9.3.0 - Adicionado suporte para fēnix® 9, fēnix® 9 Pro, fēnix® 9 Pro Solar e MARQ® (Gen 3)
+```
+
+### 한국어
+
+```
+9.4.0 - 9.3.0 버전에서 글자와 아이콘이 깨지던 문제 수정
+9.3.0 - fēnix® 9, fēnix® 9 Pro, fēnix® 9 Pro Solar 및 MARQ® (Gen 3) 지원 추가
+```
