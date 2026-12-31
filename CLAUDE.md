@@ -83,10 +83,22 @@ Only after all checks pass, copy the file to `Export/Meditate.iq` (ignored by gi
 
 ## Publishing
 
-- Upload `Export/Meditate.iq` on the [app update page](https://apps.garmin.com/developer/27465b15-5620-46da-a991-e410e822aad1/apps/c5fc5ea5-7d12-4fb9-be9c-701663a39db7/update) (needs the developer's Garmin login). The user does this.
-- Prepare a "What's New" line for English, Portuguese (Brazil and Portugal) and Korean, in the form `9.4.0 - Added support for ...`.
-- If a published version is broken, raise the version number for the fix so users receive the update.
-- Commit message: the version and the change, e.g. `9.3.0 - Added support for ...`.
+Publish only when the user asks for it. Claude can do it in the user's Edge with the Claude in Chrome extension; the user does the Garmin login. If the browser tools are missing, ask the user to send a message that starts with `@browser`.
+
+1. Add the new version to the "What's New texts" section below in English, Portuguese and Korean, in the form `9.4.0 - Added support for ...`.
+2. Open the [app update page](https://apps.garmin.com/developer/27465b15-5620-46da-a991-e410e822aad1/apps/c5fc5ea5-7d12-4fb9-be9c-701663a39db7/update). Use this link: the dashboard lists two apps called Meditate.
+3. Type the version in "App Version".
+4. Ask the user to click "Choose file" and select `C:\GarminSDK\Meditate\Export\Meditate.iq`. Claude can't attach it, because the package has about 14 MB and the extension only accepts about 10 MB. Then check in the page that the size and SHA-256 of the selected file match the checked package.
+5. Click "Upload and publish" and wait for the validation (less than a minute). The next page must show "Status: Verified", "Signature: Verified" and the new version.
+6. In each of the four languages (English, Português (Brasil), Português (Portugal), 한국어), add the new line at the top of "What's New", followed by an empty line.
+   - Keep the older entries. The limit is 4000 characters, so when there is little room left, delete a few of the oldest entries at the bottom.
+   - Set the whole text at once with JavaScript (native value setter, then an `input` event). When typing, the cursor can jump to the end of the text in the middle of the line.
+7. Open each language again to check the text, leave the other fields as they are, and click "Submit".
+8. Open the update page again. It must show the new version as "Latest app version". The public app page shows the new text at once, but the version number changes later.
+
+If a published version is broken, raise the version number for the fix so users receive the update.
+
+Commit message: the version and the change, e.g. `9.3.0 - Added support for ...`.
 
 ## What's New texts
 
