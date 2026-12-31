@@ -95,6 +95,7 @@ Newest first. Add the lines for each new version here. The Portuguese text is us
 ### English
 
 ```
+9.5.0 - Attempt to improve HRV detection a bit
 9.4.0 - Fixed corrupted text and icons from version 9.3.0
 9.3.0 - Added support for fēnix® 9, fēnix® 9 Pro, fēnix® 9 Pro Solar and MARQ® (Gen 3)
 ```
@@ -102,6 +103,7 @@ Newest first. Add the lines for each new version here. The Portuguese text is us
 ### Português
 
 ```
+9.5.0 - Tentativa de melhorar um pouco a detecção da VFC (HRV)
 9.4.0 - Corrigidos os textos e ícones corrompidos da versão 9.3.0
 9.3.0 - Adicionado suporte para fēnix® 9, fēnix® 9 Pro, fēnix® 9 Pro Solar e MARQ® (Gen 3)
 ```
@@ -109,6 +111,7 @@ Newest first. Add the lines for each new version here. The Portuguese text is us
 ### 한국어
 
 ```
+9.5.0 - HRV 감지 소폭 개선 시도
 9.4.0 - 9.3.0 버전에서 글자와 아이콘이 깨지던 문제 수정
 9.3.0 - fēnix® 9, fēnix® 9 Pro, fēnix® 9 Pro Solar 및 MARQ® (Gen 3) 지원 추가
 ```

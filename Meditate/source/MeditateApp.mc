@@ -33,7 +33,19 @@ class MeditateApp extends App.AppBase {
         }
     }
 
-    
+    // onInactive() is called when a watch with multitasking hides the app without closing it
+    function onInactive(state) {
+        if (heartbeatIntervalsSensor!=null) {
+            heartbeatIntervalsSensor.suspendRetries();
+        }
+    }
+
+    // onActive() is called when the app is visible again
+    function onActive(state) {
+        if (heartbeatIntervalsSensor!=null) {
+            heartbeatIntervalsSensor.resumeRetries();
+        }
+    }
 
     // Return the initial view of your application here
     function getInitialView() {      
